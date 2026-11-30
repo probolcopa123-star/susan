@@ -1,212 +1,181 @@
-
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Actividades Positivas</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividades Positivas</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-body {
-    font-family: 'Poppins', sans-serif;
-    background: linear-gradient(135deg, #e1ede4, #f5f4e9, #cddfd2);
-    color: #284b3b;
-    min-height: 100vh;
-    padding: 35px 15px;
-}
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e1ede4, #f5f4e9, #cddfd2);
+            color: #284b3b;
+            min-height: 100vh;
+            padding: 35px 15px;
+        }
 
-/* RECUADRO PRINCIPAL */
+        /* RECUADRO PRINCIPAL */
 
-.contenedor {
-    width: 95%;
-    max-width: 1250px;
-    margin: auto;
-    padding: 30px;
-    background: rgba(250, 252, 248, .97);
-    border: 2px solid #b3cbb8;
-    border-radius: 22px;
-    box-shadow: 0 10px 30px rgba(40, 75, 59, .15);
-}
+        .contenedor {
+            width: 95%;
+            max-width: 1250px;
+            margin: auto;
+            padding: 30px;
+            background: rgba(250, 252, 248, .97);
+            border: 2px solid #b3cbb8;
+            border-radius: 22px;
+            box-shadow: 0 10px 30px rgba(40, 75, 59, .15);
+        }
 
-/* TITULO */
+        /* TITULO */
 
-.titulo {
-    text-align: center;
-    margin-bottom: 30px;
-}
+        .titulo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
 
-.titulo h1 {
-    color: #28543e;
-    font-size: 38px;
-    font-weight: 600;
-    margin-bottom: 12px;
-    letter-spacing: 1px;
-}
+        .titulo h1 {
+            color: #28543e;
+            font-size: 38px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
 
-.decoracion {
-    width: 100px;
-    height: 4px;
-    margin: auto;
-    background: #7ca58a;
-    border-radius: 10px;
-}
+        .decoracion {
+            width: 100px;
+            height: 4px;
+            margin: auto;
+            background: #7ca58a;
+            border-radius: 10px;
+        }
 
-/* GALERIA INTERACTIVA */
+        /* GALERIA */
 
-.gallery {
-    display: flex;
-    width: 100%;
-    height: 440px;
-    gap: 12px;
-}
+        .gallery {
+            display: flex;
+            width: 100%;
+            height: 440px;
+            gap: 12px;
+        }
 
-.gallery figure {
-    position: relative;
-    flex-grow: 1;
-    flex-basis: 0;
-    min-width: 0;
-    overflow: hidden;
-    border-radius: 14px;
-    border: 2px solid #b7cdbd;
-    background: #355e48;
-    transition: flex-grow .6s ease, box-shadow .4s ease;
-}
+        .gallery figure {
+            position: relative;
+            flex-grow: 1;
+            flex-basis: 0;
+            min-width: 0;
+            overflow: hidden;
+            border-radius: 14px;
+            border: 2px solid #b7cdbd;
+            background: #355e48;
+            transition: flex-grow .6s ease, box-shadow .4s ease;
+            cursor: pointer;
+        }
 
-/* EXPANSION DEL RECUADRO */
+        /* EXPANSION EN COMPUTADORA */
 
-.gallery figure:hover {
-    flex-grow: 5;
-    box-shadow: 0 5px 20px rgba(40, 84, 62, .25);
-}
+        @media (hover: hover) {
+            .gallery figure:hover {
+                flex-grow: 5;
+                box-shadow: 0 5px 20px rgba(40, 84, 62, .25);
+            }
 
-/* IMAGENES */
+            .gallery figure:hover img {
+                opacity: 1;
+            }
 
-.gallery img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: contain;
-    object-position: center top;
-    opacity: .88;
-    transition: opacity .5s ease;
-}
+            .gallery figure:hover figcaption {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
 
-.gallery figure:hover img {
-    opacity: 1;
-    cursor: pointer;
-}
+        /* IMAGENES */
 
-/* TEXTO SOBRE LAS FOTOS */
+        .gallery img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+            object-position: center top;
+            opacity: .88;
+            transition: opacity .5s ease;
+        }
 
-.gallery figcaption {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    padding: 25px 18px;
-    color: white;
+        /* TEXTO SOBRE LAS FOTOS */
 
-    background: linear-gradient(
-        to top,
-        rgba(22, 54, 37, .97),
-        rgba(42, 85, 58, .70),
-        transparent
-    );
+        .gallery figcaption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 25px 18px;
+            color: white;
 
-    opacity: 0;
-    transform: translateY(15px);
-    transition: opacity .5s ease, transform .5s ease;
-}
+            background: linear-gradient(
+                to top,
+                rgba(22, 54, 37, .97),
+                rgba(42, 85, 58, .70),
+                transparent
+            );
 
-.gallery figure:hover figcaption {
-    opacity: 1;
-    transform: translateY(0);
-}
+            opacity: 0;
+            transform: translateY(15px);
+            transition: opacity .5s ease, transform .5s ease;
+            pointer-events: none;
+        }
 
-.gallery figcaption strong {
-    display: block;
-    font-size: 22px;
-    font-weight: 600;
-    color: #eff8ef;
-    margin-bottom: 10px;
-}
+        .gallery figcaption strong {
+            display: block;
+            font-size: 22px;
+            font-weight: 600;
+            color: #eff8ef;
+            margin-bottom: 10px;
+        }
 
-.gallery figcaption p {
-    font-size: 14px;
-    font-weight: 300;
-    line-height: 1.7;
-}
-
-/* DETALLE INFERIOR */
-
-.detalle {
-    margin-top: 22px;
-    text-align: center;
-    color: #668875;
-    font-size: 13px;
-    letter-spacing: 1px;
-    font-weight: 400;
-}
-
-/* CELULARES */
-
-@media (max-width: 700px) {
-
-    body {
-        padding: 15px 8px;
-    }
-
-    .contenedor {
-        width: 100%;
-        padding: 18px 12px;
-        border-radius: 15px;
-    }
-
-    .titulo h1 {
-        font-size: 27px;
-    }
-
-    .gallery {
-        height: 380px;
-        gap: 6px;
-    }
-
-    .gallery figure:hover {
-        flex-grow: 5;
-    }
-
-    .gallery figcaption {
-        padding: 12px 8px;
-    }
-
-    .gallery figcaption strong {
-        font-size: 16px;
-    }
-
-    .gallery figcaption p {
-        font-size: 11px;
-        line-height: 1.5;
-    }
-
-        .boton:hover {
-        .historia {
-            background-color: #eeeeee;
-            border-left: 6px solid #800020;
-            padding: 20px;
+        .gallery figcaption p {
+            font-size: 14px;
+            font-weight: 300;
             line-height: 1.7;
         }
 
-        .boton:hover {
-            background-color: #eeeeee;
+        /* ACTIVACION AL PRESIONAR O TOCAR */
+
+        .gallery figure.active {
+            flex-grow: 5;
+            box-shadow: 0 5px 20px rgba(40, 84, 62, .25);
         }
+
+        .gallery figure.active img {
+            opacity: 1;
+        }
+
+        .gallery figure.active figcaption {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* DETALLE INFERIOR */
+
+        .detalle {
+            margin-top: 22px;
+            text-align: center;
+            color: #668875;
+            font-size: 13px;
+            letter-spacing: 1px;
+            font-weight: 400;
+        }
+
+        /* BOTON VOLVER */
 
         .volver {
             text-align: center;
@@ -215,90 +184,179 @@ body {
 
         .volver a {
             display: inline-block;
-            background-color: #800020;
+            background-color: #28543e;
             color: white;
             text-decoration: none;
             padding: 15px 25px;
             font-weight: bold;
+            border-radius: 8px;
+            transition: background-color .3s ease;
         }
 
+        .volver a:hover {
+            background-color: #47785a;
+        }
 
+        /* CELULARES Y TABLETS */
 
+        @media (max-width: 700px) {
 
-}
+            body {
+                padding: 15px 8px;
+            }
 
-/* REDUCIR MOVIMIENTO */
+            .contenedor {
+                width: 100%;
+                padding: 18px 12px;
+                border-radius: 15px;
+            }
 
-@media (prefers-reduced-motion: reduce) {
-    * {
-        transition: none !important;
-    }
-}
+            .titulo h1 {
+                font-size: 27px;
+            }
 
-</style>
+            .gallery {
+                height: 380px;
+                gap: 6px;
+            }
+
+            .gallery figure {
+                border-radius: 10px;
+            }
+
+            /* Al presionar, se expande */
+
+            .gallery figure.active {
+                flex-grow: 5;
+            }
+
+            .gallery figcaption {
+                padding: 12px 8px;
+            }
+
+            .gallery figcaption strong {
+                font-size: 16px;
+            }
+
+            .gallery figcaption p {
+                font-size: 11px;
+                line-height: 1.5;
+            }
+
+            .volver a {
+                padding: 12px 18px;
+                font-size: 13px;
+            }
+        }
+
+        /* REDUCIR MOVIMIENTO */
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+            }
+        }
+
+    </style>
 </head>
 
 <body>
 
-<main class="contenedor">
+    <main class="contenedor">
 
-    <div class="titulo">
-        <h1>Actividades Positivas</h1>
-        <div class="decoracion"></div>
-    </div>
+        <div class="titulo">
+            <h1>Actividades Positivas</h1>
+            <div class="decoracion"></div>
+        </div>
 
-    <section class="gallery">
+        <section class="gallery">
 
-        <figure>
-            <img src="y1.jpg" alt="Actividad solidaria">
+            <!-- ACTIVIDAD 1 -->
+            <figure tabindex="0" role="button" aria-expanded="false">
+                <img src="y1.jpg" alt="Actividad solidaria">
 
-            <figcaption>
-                <strong>Solidaridad</strong>
-                <p>
-                    Realizamos actividades de apoyo y solidaridad,
-                    compartiendo con quienes más lo necesitan.
-                </p>
-            </figcaption>
-        </figure>
+                <figcaption>
+                    <strong>Solidaridad</strong>
+                    <p>
+                        Realizamos actividades de apoyo y solidaridad,
+                        compartiendo con quienes más lo necesitan.
+                    </p>
+                </figcaption>
+            </figure>
 
-        <figure>
-            <img src="y2.jpg" alt="Cuidado del medio ambiente">
+            <!-- ACTIVIDAD 2 -->
+            <figure tabindex="0" role="button" aria-expanded="false">
+                <img src="y2.jpg" alt="Cuidado del medio ambiente">
 
-            <figcaption>
-                <strong>Cuidado ambiental</strong>
-                <p>
-                    Participamos en actividades de siembra y cuidado
-                    de la naturaleza, contribuyendo a un entorno más bonito.
-                </p>
-            </figcaption>
-        </figure>
+                <figcaption>
+                    <strong>Cuidado ambiental</strong>
+                    <p>
+                        Participamos en actividades de siembra y cuidado
+                        de la naturaleza, contribuyendo a un entorno más bonito.
+                    </p>
+                </figcaption>
+            </figure>
 
-        <figure>
-            <img src="y3.jpg" alt="Entrega de donaciones">
+            <!-- ACTIVIDAD 3 -->
+            <figure tabindex="0" role="button" aria-expanded="false">
+                <img src="y3.jpg" alt="Entrega de donaciones">
 
-            <figcaption>
-                <strong>Generosidad</strong>
-                <p>
-                    Colaboramos con la entrega de donaciones,
-                    demostrando nuestro compromiso y apoyo a la comunidad.
-                </p>
-            </figcaption>
-        </figure>
+                <figcaption>
+                    <strong>Generosidad</strong>
+                    <p>
+                        Colaboramos con la entrega de donaciones,
+                        demostrando nuestro compromiso y apoyo a la comunidad.
+                    </p>
+                </figcaption>
+            </figure>
 
-    </section>
+        </section>
 
-    <div class="detalle">
-        Unidad Educativa Fiscal Provincia de Bolívar
-    </div>
- <div class="volver">
+        <div class="detalle">
+            Unidad Educativa Fiscal Provincia de Bolívar
+        </div>
 
+        <div class="volver">
             <a href="index.html" target="_self">
                 VOLVER A LA PÁGINA PRINCIPAL
             </a>
-
         </div>
-</main>
+
+    </main>
+
+    <!-- FUNCION PARA TOCAR / PRESIONAR LAS IMAGENES -->
+    <script>
+        const figuras = document.querySelectorAll('.gallery figure');
+
+        figuras.forEach((figura) => {
+
+            figura.addEventListener('click', () => {
+                const estabaActiva = figura.classList.contains('active');
+
+                // Cerrar todas las imágenes
+                figuras.forEach((f) => {
+                    f.classList.remove('active');
+                    f.setAttribute('aria-expanded', 'false');
+                });
+
+                // Si no estaba abierta, abrirla
+                if (!estabaActiva) {
+                    figura.classList.add('active');
+                    figura.setAttribute('aria-expanded', 'true');
+                }
+            });
+
+            // Permite usar las imágenes con teclado también
+            figura.addEventListener('keydown', (evento) => {
+                if (evento.key === 'Enter' || evento.key === ' ') {
+                    evento.preventDefault();
+                    figura.click();
+                }
+            });
+
+        });
+    </script>
 
 </body>
 </html>
-
+```
