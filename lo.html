@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actividades Positivas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e1ede4, #f5f4e9, #cddfd2);
+    color: #284b3b;
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+/* RECUADRO PRINCIPAL */
+
+.contenedor {
+    width: 95%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(250, 252, 248, .97);
+    border: 2px solid #b3cbb8;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(40, 75, 59, .15);
+}
+
+/* TITULO */
+
+.titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titulo h1 {
+    color: #28543e;
+    font-size: 38px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.decoracion {
+    width: 100px;
+    height: 4px;
+    margin: auto;
+    background: #7ca58a;
+    border-radius: 10px;
+}
+
+/* GALERIA INTERACTIVA */
+
+.gallery {
+    display: flex;
+    width: 100%;
+    height: 440px;
+    gap: 12px;
+}
+
+.gallery figure {
+    position: relative;
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 2px solid #b7cdbd;
+    background: #355e48;
+    transition: flex-grow .6s ease, box-shadow .4s ease;
+}
+
+/* EXPANSION DEL RECUADRO */
+
+.gallery figure:hover {
+    flex-grow: 5;
+    box-shadow: 0 5px 20px rgba(40, 84, 62, .25);
+}
+
+/* IMAGENES */
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    object-position: center top;
+    opacity: .88;
+    transition: opacity .5s ease;
+}
+
+.gallery figure:hover img {
+    opacity: 1;
+    cursor: pointer;
+}
+
+/* TEXTO SOBRE LAS FOTOS */
+
+.gallery figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 18px;
+    color: white;
+
+    background: linear-gradient(
+        to top,
+        rgba(22, 54, 37, .97),
+        rgba(42, 85, 58, .70),
+        transparent
+    );
+
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity .5s ease, transform .5s ease;
+}
+
+.gallery figure:hover figcaption {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gallery figcaption strong {
+    display: block;
+    font-size: 22px;
+    font-weight: 600;
+    color: #eff8ef;
+    margin-bottom: 10px;
+}
+
+.gallery figcaption p {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+/* DETALLE INFERIOR */
+
+.detalle {
+    margin-top: 22px;
+    text-align: center;
+    color: #668875;
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+/* CELULARES */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 15px 8px;
+    }
+
+    .contenedor {
+        width: 100%;
+        padding: 18px 12px;
+        border-radius: 15px;
+    }
+
+    .titulo h1 {
+        font-size: 27px;
+    }
+
+    .gallery {
+        height: 380px;
+        gap: 6px;
+    }
+
+    .gallery figure:hover {
+        flex-grow: 5;
+    }
+
+    .gallery figcaption {
+        padding: 12px 8px;
+    }
+
+    .gallery figcaption strong {
+        font-size: 16px;
+    }
+
+    .gallery figcaption p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+        .boton:hover {
+        .historia {
+            background-color: #eeeeee;
+            border-left: 6px solid #800020;
+            padding: 20px;
+            line-height: 1.7;
+        }
+
+        .boton:hover {
+            background-color: #eeeeee;
+        }
+
+        .volver {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .volver a {
+            display: inline-block;
+            background-color: #800020;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-weight: bold;
+        }
+
+
+
+
+}
+
+/* REDUCIR MOVIMIENTO */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="contenedor">
+
+    <div class="titulo">
+        <h1>Actividades Positivas</h1>
+        <div class="decoracion"></div>
+    </div>
+
+    <section class="gallery">
+
+        <figure>
+            <img src="y1.jpg" alt="Actividad solidaria">
+
+            <figcaption>
+                <strong>Solidaridad</strong>
+                <p>
+                    Realizamos actividades de apoyo y solidaridad,
+                    compartiendo con quienes más lo necesitan.
+                </p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="y2.jpg" alt="Cuidado del medio ambiente">
+
+            <figcaption>
+                <strong>Cuidado ambiental</strong>
+                <p>
+                    Participamos en actividades de siembra y cuidado
+                    de la naturaleza, contribuyendo a un entorno más bonito.
+                </p>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="y3.jpg" alt="Entrega de donaciones">
+
+            <figcaption>
+                <strong>Generosidad</strong>
+                <p>
+                    Colaboramos con la entrega de donaciones,
+                    demostrando nuestro compromiso y apoyo a la comunidad.
+                </p>
+            </figcaption>
+        </figure>
+
+    </section>
+
+    <div class="detalle">
+        Unidad Educativa Fiscal Provincia de Bolívar
+    </div>
+ <div class="volver">
+
+            <a href="frames.html" target="_self">
+                VOLVER A LA PÁGINA PRINCIPAL
+            </a>
+
+        </div>
+</main>
+
+</body>
+</html>
+
