@@ -1,127 +1,217 @@
+
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
-    <title>Menú</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Institucional</title>
 
     <style>
-        html, body {
+        * {
             margin: 0;
             padding: 0;
-            width: 100%;
-            min-height: 100%;
+            box-sizing: border-box;
         }
 
         body {
-            background-color: white;
-            font-family: Arial, sans-serif;
-            color: black;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f4f1f2;
+            color: #333;
+            padding-bottom: 30px;
         }
 
-        .titulo {
-            width: 100%;
-            background-color: #800020;
+        header {
+            background: linear-gradient(135deg, #500018, #92002e);
             color: white;
+            padding: 35px 20px;
             text-align: center;
-            padding: 18px 0;
-            font-size: 28px;
-            font-weight: bold;
+            border-radius: 0 0 30px 30px;
+            box-shadow: 0 5px 15px #0002;
         }
 
-        .seccion {
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 4px;
+        }
+
+        header p {
+            margin-top: 8px;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 18px;
+        }
+
+        .grupo {
+            background: white;
+            padding: 20px;
+            margin-bottom: 22px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px #00000012;
+        }
+
+        .grupo h2 {
             color: #800020;
-            font-size: 18px;
-            font-weight: bold;
-            padding: 16px 10px 8px 10px;
-            border-bottom: 2px solid #800020;
+            font-size: 19px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ead5dc;
         }
 
-        a {
-            display: block;
-            color: black;
+        .enlaces {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+        }
+
+        .enlaces a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
             text-decoration: none;
-            padding: 13px 15px;
-            font-size: 16px;
-            border-bottom: 1px solid #dddddd;
+            color: #444;
+            background: #faf6f7;
+            padding: 16px;
+            border-radius: 10px;
+            border-left: 4px solid #800020;
+            transition: 0.3s;
+            font-size: 15px;
         }
 
-        a:hover {
-            background-color: #800020;
+        .enlaces a:hover {
+            background: #800020;
             color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 12px #80002030;
+        }
+
+        .icono {
+            font-size: 22px;
+        }
+
+        .institucion {
+            text-align: center;
+            margin: 35px auto 10px;
+        }
+
+        .institucion img {
+            width: 300px;
+            max-width: 90%;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px #0002;
+            transition: 0.3s;
+        }
+
+        .institucion img:hover {
+            transform: scale(1.03);
+        }
+
+        footer {
+            text-align: center;
+            color: #777;
+            font-size: 13px;
+            margin-top: 25px;
         }
     </style>
 </head>
 
 <body>
 
-    <div class="titulo">
-        MENÚ
-    </div>
+    <header>
+        <h1>MENÚ</h1>
+        <p>Portal de información institucional</p>
+    </header>
 
-    <div class="seccion">
-        INSTITUCIÓN
-    </div>
+    <main>
 
-    <a href="informacion general y academica.html" target="_top">
-        Información general y académica
-    </a>
- <a href="proyecto de diseño.html" target="_top">
-       Himno y fotos
-    </a>
+        <section class="grupo">
+            <h2>🏫 INSTITUCIÓN</h2>
 
-    <div class="seccion">
-        ACTIVIDADES Y EVENTOS
-    </div>
+            <div class="enlaces">
+                <a href="informacion general y academica.html" target="_top">
+                    <span class="icono">📚</span>
+                    Información general y académica
+                </a>
 
-    <a href="informacion_deportiva.html" target="_top">
-        Información deportiva
-    </a>
+                <a href="hino.html" target="_top">
+                    <span class="icono">🎵</span>
+                    Himno
+                </a>
+            </div>
+        </section>
 
-    <a href="EVENTOS.html" target="_top">
-        Noticias y novedades
-    </a>
+        <section class="grupo">
+            <h2>🏆 ACTIVIDADES Y EVENTOS</h2>
 
-    <div class="seccion">
-        SERVICIOS
-    </div>
+            <div class="enlaces">
+                <a href="informacion_deportiva.html" target="_top">
+                    <span class="icono">⚽</span>
+                    Información deportiva
+                </a>
 
-    <a href="bar.html" target="_top">
-        Menú general del bar
-    </a>
-<div class="seccion">
-       SUSAN
-    </div>
+                <a href="EVENTOS.html" target="_top">
+                    <span class="icono">📰</span>
+                    Noticias y novedades
+                </a>
+            </div>
+        </section>
 
-    <a href="lo.html" target="_top">
-       actividades solidarias
-    </a>
-<div class="seccion">
-       CARTAS
-    </div>
+        <section class="grupo">
+            <h2>🍽️ SERVICIOS</h2>
 
-    <a href="cartas.html" target="_top">
-       actividad
-    </a>
+            <div class="enlaces">
+                <a href="bar.html" target="_top">
+                    <span class="icono">🥗</span>
+                    Menú general del bar
+                </a>
+            </div>
+        </section>
 
-  <div class="seccion">
-        SERVICIOS
-    </div>
+        <section class="grupo">
+            <h2>💗 SUSAN</h2>
 
-    <a href="bar.html" target="_top">
-        Menú general del bar
-    </a>
-  
-<div style="text-align: center;">
-  <a href="https://colegioprovinciabo.wixsite.com/provinciadebolivar/acerca-de-1" target="_blank">
-    <img
-      src="https://th.bing.com/th/id/OIP.xqJmSveRFnXXOC_7RjRaTQAAAA?w=276&h=169&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3
-"
-      alt="Descripción de la imagen"
-      width="300"
-    >
-  </a>
+            <div class="enlaces">
+                <a href="lo.html" target="_top">
+                    <span class="icono">🤝</span>
+                    Actividades solidarias
+                </a>
+
+                <a href="carta.html" target="_top">
+                    <span class="icono">✉️</span>
+                    Cartas
+                </a>
+            </div>
+        </section>
+
+        <section class="grupo">
+            <h2>🍴 SERVICIOS</h2>
+
+            <div class="enlaces">
+                <a href="bar.html" target="_top">
+                    <span class="icono">🍔</span>
+                    Menú general del bar
+                </a>
+            </div>
+        </section>
+
+        <div class="institucion">
+            <a href="https://colegioprovinciabo.wixsite.com/provinciadebolivar/acerca-de-1"
+               target="_blank">
+                <img
+                    src="https://th.bing.com/th/id/OIP.xqJmSveRFnXXOC_7RjRaTQAAAA?w=276&h=169&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                    alt="Imagen de la institución">
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        Portal de información institucional
+    </footer>
 
 </body>
-
 </html>
