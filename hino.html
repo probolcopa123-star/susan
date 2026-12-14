@@ -1,66 +1,326 @@
-<!doctype html>
-<html> 
+
+<!DOCTYPE html>
+<html lang="es">
+
 <head>
-<title> Provincia de Bolívar </title> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Provincia de Bolívar | Información Institucional</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f5f1ed;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4b1725, #722f37, #934b55);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            border-radius: 0 0 35px 35px;
+            box-shadow: 0 5px 15px #0002;
+        }
+
+        header h1 {
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #f5e6d3;
+        }
+
+        .logo {
+            text-align: center;
+            margin-top: -25px;
+        }
+
+        .logo img {
+            width: 170px;
+            height: 170px;
+            object-fit: contain;
+            background: white;
+            padding: 12px;
+            border-radius: 50%;
+            border: 5px solid #f5e6d3;
+            box-shadow: 0 5px 15px #0002;
+        }
+
+        .contenedor {
+            width: 90%;
+            max-width: 1000px;
+            margin: 35px auto;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 18px;
+            box-shadow: 0 5px 18px #0000000c;
+            border-left: 6px solid #722f37;
+        }
+
+        .tarjeta h2 {
+            color: #722f37;
+            font-size: 27px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ead9ce;
+            padding-bottom: 10px;
+        }
+
+        .tarjeta p {
+            font-size: 18px;
+            text-align: justify;
+            color: #555;
+        }
+
+        .himno {
+            background: #fff;
+            padding: 35px 20px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 5px 18px #0000000c;
+        }
+
+        .himno h2 {
+            color: #722f37;
+            font-size: 29px;
+            margin-bottom: 25px;
+        }
+
+        .estrofa {
+            background: #faf5f0;
+            border-radius: 14px;
+            padding: 22px;
+            margin: 20px auto;
+            max-width: 650px;
+            border-top: 3px solid #722f37;
+        }
+
+        .estrofa h3 {
+            color: #722f37;
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .estrofa p {
+            font-size: 17px;
+            line-height: 2;
+            color: #444;
+        }
+
+        .volver {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .volver a {
+            display: inline-block;
+            background: #722f37;
+            color: white;
+            padding: 15px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .volver a:hover {
+            background: #4b1725;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            background: #4b1725;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 45px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 27px;
+            }
+
+            .contenedor {
+                width: 94%;
+            }
+
+            .tarjeta {
+                padding: 22px;
+            }
+
+            .tarjeta h2 {
+                font-size: 24px;
+            }
+
+            .tarjeta p {
+                font-size: 16px;
+            }
+
+            .himno h2 {
+                font-size: 24px;
+            }
+
+            .estrofa p {
+                font-size: 15px;
+            }
+
+            .logo img {
+                width: 140px;
+                height: 140px;
+            }
+        }
+    </style>
 </head>
-<center>
-<h1 style="color:#722f37;front-size:50px; background-color:#f5e6d3;"> Provincia de Bolívar </h1>
-<!--LOGO DEL COLEGIO-->
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb1wIaeK2OrPbtL0wD2s20eGM-k7CU1K2UEjkvrhgSpg&s=10.png" alt="Provincia de Bolívar">
-</center>
-<!--MISIÓN-->
-<h1 style="color:#722f37;font-size:40px;background-color:#f5e6d3;"> Misión
-</h1>
-<p style="color:#722f37;font-size:27px;">Brindar una educación de calidad que combine la excelencia académica con la formación técnica, preparando a nuestros jóvenes para enfrentar con éxito los retos del mundo actual.
-</p>
-<!--VISIÓN-->
-<h1 style="color:#722f37;font-size:40px;background-color:#f5e6d3;"> Visión
-</h1>
-<p style="color:#722f37;font-size:27px;">Ser un referente educativo a nivel regional, reconocido por la calidad de nuestros egresados y el impacto positivo en la sociedad.
-</p>
-<!--HIMNO-->
- <center>
-<h1 style="color:#722f37;font-size:45px;background-color:#f5e6d3;"> Himno del Colegio Provincia de Bolívar
-</h1>
-</center>
-<center>
-<h2 style="color:#722f37;font-size:35px;"> Coro
-</h2>
-<p style="color:#722f37;font-size:25px;"> Colegio Provincia de Bolívar <br>
-Junto a ti forjaremos la historia<br>
-Tu nombre cual faro de luz<br>
-Ilumina con tanta virtud<br>
-Tu nombre es una eterna verdad<br>
-Que en el joven ejemplo seáis.
-</p>
-<h2 style="color:#722f37;font-size:35px;">
-I
-</h2>
-<p style="color:#722f37;font-size:25px;"> Un glorioso nombre te cobija<br>
-La verdad y justicia son tu nombre<br>
-Junro a ti abriremos los surcos<br>
-Sembrar ciencias,arte y verdad<br>
-Las simientes que al despertar<br>
-Encontrarán la luz del saber.
-</p>
-<h2 style="color:#722f37;font-size:35px;"> II
-</h2>
-<p style="color:#722f37;font-size:25px;"> Noble y divina misión del colegio<br>
-Imponderable honor sin igual<br>
-Instruir, educar, preparar<br>
-Al joven eterna esperanza<br>
-Nueva savia que un mañana mejor<br>
-Será luz mi patria Ecuador.
-</p>
-<h2 style="color:#722f37;font-size:35px;"> III
-</h2>
-<p style="color:#722f37;font-size:25px;"> Adelante Bolívar<br>
-Junto a ti escribiré la historia<br>
-En tus aulas destellas de luz<br>
-Cual lumbre en sagrado santuario<br>
-De tecnología, ciencia y saber<br>
-Que se esparcen por todo el confín.
-</center>
-</p>
+
+<body>
+
+    <header>
+        <h1>PROVINCIA DE BOLÍVAR</h1>
+        <p>Unidad Educativa Fiscal Provincia Bolívar</p>
+    </header>
+
+    <!-- LOGO DEL COLEGIO -->
+
+    <div class="logo">
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb1wIaeK2OrPbtL0wD2s20eGM-k7CU1K2UEjkvrhgSpg&s=10.png"
+            alt="Logo Provincia de Bolívar">
+    </div>
+
+    <main class="contenedor">
+
+        <!-- MISIÓN -->
+
+        <section class="tarjeta">
+
+            <h2>🎯 Nuestra Misión</h2>
+
+            <p>
+                Brindar una educación de calidad que combine la excelencia
+                académica con la formación técnica, preparando a nuestros
+                jóvenes para enfrentar con éxito los retos del mundo actual.
+            </p>
+
+        </section>
+
+        <!-- VISIÓN -->
+
+        <section class="tarjeta">
+
+            <h2>🌟 Nuestra Visión</h2>
+
+            <p>
+                Ser un referente educativo a nivel regional, reconocido
+                por la calidad de nuestros egresados y el impacto positivo
+                en la sociedad.
+            </p>
+
+        </section>
+
+        <!-- HIMNO -->
+
+        <section class="himno">
+
+            <h2>🎵 Himno del Colegio Provincia de Bolívar</h2>
+
+            <div class="estrofa">
+
+                <h3>Coro</h3>
+
+                <p>
+                    Colegio Provincia de Bolívar<br>
+                    Junto a ti forjaremos la historia<br>
+                    Tu nombre cual faro de luz<br>
+                    Ilumina con tanta virtud<br>
+                    Tu nombre es una eterna verdad<br>
+                    Que en el joven ejemplo seáis.
+                </p>
+
+            </div>
+
+            <div class="estrofa">
+
+                <h3>I</h3>
+
+                <p>
+                    Un glorioso nombre te cobija<br>
+                    La verdad y justicia son tu nombre<br>
+                    Junro a ti abriremos los surcos<br>
+                    Sembrar ciencias, arte y verdad<br>
+                    Las simientes que al despertar<br>
+                    Encontrarán la luz del saber.
+                </p>
+
+            </div>
+
+            <div class="estrofa">
+
+                <h3>II</h3>
+
+                <p>
+                    Noble y divina misión del colegio<br>
+                    Imponderable honor sin igual<br>
+                    Instruir, educar, preparar<br>
+                    Al joven eterna esperanza<br>
+                    Nueva savia que un mañana mejor<br>
+                    Será luz mi patria Ecuador.
+                </p>
+
+            </div>
+
+            <div class="estrofa">
+
+                <h3>III</h3>
+
+                <p>
+                    Adelante Bolívar<br>
+                    Junto a ti escribiré la historia<br>
+                    En tus aulas destellas de luz<br>
+                    Cual lumbre en sagrado santuario<br>
+                    De tecnología, ciencia y saber<br>
+                    Que se esparcen por todo el confín.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- BOTÓN VOLVER -->
+
+        <div class="volver">
+
+            <a href="index.html" target="_self">
+                ← VOLVER A LA PÁGINA PRINCIPAL
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Unidad Educativa Fiscal Provincia Bolívar</p>
+        <p>Formando estudiantes con valores, conocimientos y excelencia.</p>
+    </footer>
+
 </body>
 </html>
