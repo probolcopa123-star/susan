@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,140 +7,266 @@
     <title>Noticias y Novedades | Provincia Bolívar</title>
 
     <style>
-        body {
+        * {
             margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: white;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f3f4;
             color: #333;
+            line-height: 1.6;
         }
 
         header {
-            background-color: #6d1028;
+            background: linear-gradient(135deg, #4b0018, #800020, #a52a48);
             color: white;
+            padding: 55px 20px;
             text-align: center;
-            padding: 25px 10px;
+            position: relative;
+            overflow: hidden;
         }
 
         header h1 {
-            margin: 0;
-            font-size: 28px;
+            font-size: 34px;
+            letter-spacing: 2px;
         }
 
         header p {
-            margin: 8px 0 0;
+            margin-top: 10px;
             font-size: 16px;
+            color: #f3dce3;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            background: #ffffff25;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 12px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
         }
 
         .contenedor {
-            width: 85%;
-            margin: 35px auto;
+            width: 90%;
+            max-width: 1050px;
+            margin: 40px auto;
         }
 
-        h2 {
-            color: #6d1028;
-            border-bottom: 2px solid #6d1028;
-            padding-bottom: 10px;
-            margin-top: 35px;
+        .titulo-seccion {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #800020;
+            font-size: 24px;
+            margin: 40px 0 22px;
+        }
+
+        .titulo-seccion::after {
+            content: "";
+            height: 2px;
+            flex: 1;
+            background: #dfc3cc;
         }
 
         .noticia {
-            border-left: 5px solid #6d1028;
-            padding: 15px 20px;
-            margin: 20px 0;
-            line-height: 1.6;
-            background-color: #fff;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 22px;
+            box-shadow: 0 5px 18px #0000000c;
+            border-top: 4px solid #800020;
+            transition: 0.3s;
+        }
+
+        .noticia:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 22px #00000018;
+        }
+
+        .categoria {
+            color: #800020;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
 
         .noticia h3 {
-            color: #6d1028;
-            margin-top: 0;
+            color: #650019;
+            font-size: 20px;
+            margin: 12px 0;
+        }
+
+        .noticia p {
+            margin-bottom: 12px;
+            color: #555;
+        }
+
+        .video {
+            margin-top: 20px;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #eee;
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%;
+        }
+
+        .video iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .cronograma-intro {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .tabla-contenedor {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px #0000000c;
         }
 
         .cronograma {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 20px;
         }
 
         .cronograma th {
-            background-color: #6d1028;
+            background: #800020;
             color: white;
-            padding: 12px;
+            padding: 17px;
             text-align: left;
+            font-size: 15px;
         }
 
         .cronograma td {
-            border: 1px solid #ccc;
-            padding: 11px;
-            vertical-align: top;
+            padding: 15px 17px;
+            border-bottom: 1px solid #eee;
         }
 
         .cronograma tr:nth-child(even) {
-            background-color: #fafafa;
+            background: #faf6f7;
+        }
+
+        .cronograma tr:hover {
+            background: #f3e4e9;
         }
 
         .fecha {
+            color: #800020;
             font-weight: bold;
-            color: #6d1028;
             white-space: nowrap;
         }
 
         .actividad {
             font-weight: bold;
+            color: #444;
         }
 
-        footer {
-            margin-top: 40px;
-            background-color: #6d1028;
-            color: white;
+        .volver {
             text-align: center;
-            padding: 15px;
-        }
-
-        @media (max-width: 700px) {
-            .contenedor {
-                width: 92%;
-            }
-
-            .cronograma {
-                font-size: 14px;
-            }
-
-            .cronograma th,
-            .cronograma td {
-                padding: 8px;
-            }
-        }
-.volver {
-            text-align: center;
-            margin-top: 35px;
+            margin: 45px 0;
         }
 
         .volver a {
             display: inline-block;
-            background-color: #800020;
+            background: #800020;
             color: white;
             text-decoration: none;
-            padding: 15px 25px;
+            padding: 15px 28px;
+            border-radius: 30px;
             font-weight: bold;
+            transition: 0.3s;
         }
 
+        .volver a:hover {
+            background: #500015;
+            transform: scale(1.04);
+        }
+
+        footer {
+            background: #4b0018;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                padding: 40px 15px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+
+            .contenedor {
+                width: 94%;
+            }
+
+            .noticia {
+                padding: 18px;
+            }
+
+            .titulo-seccion {
+                font-size: 21px;
+            }
+
+            .tabla-contenedor {
+                overflow-x: auto;
+            }
+
+            .cronograma {
+                min-width: 490px;
+                font-size: 14px;
+            }
+
+            .cronograma td,
+            .cronograma th {
+                padding: 12px;
+            }
+        }
     </style>
 </head>
 
 <body>
 
     <header>
+        <span class="etiqueta">PORTAL INSTITUCIONAL</span>
+
         <h1>NOTICIAS Y NOVEDADES</h1>
+
         <p>Unidad Educativa Fiscal Provincia Bolívar</p>
     </header>
 
-    <div class="contenedor">
+    <main class="contenedor">
 
         <!-- NOTICIAS -->
-        <h2>Noticias</h2>
 
-        <div class="noticia">
+        <h2 class="titulo-seccion">
+            📰 Noticias
+        </h2>
+
+        <article class="noticia">
+
+            <span class="categoria">Información académica</span>
+
             <h3>Finalización de pasantías de Tercero de Bachillerato</h3>
 
             <p>
@@ -153,13 +280,20 @@
                 <strong>sin ninguna novedad</strong>, cumpliendo con las
                 actividades establecidas durante sus pasantías.
             </p>
-        </div>
+
+        </article>
 
 
         <!-- NOVEDADES -->
-        <h2>Novedades</h2>
 
-        <div class="noticia">
+        <h2 class="titulo-seccion">
+            ✨ Novedades
+        </h2>
+
+        <article class="noticia">
+
+            <span class="categoria">Actividad cívica</span>
+
             <h3>Preparación para el Juramento de la Bandera</h3>
 
             <p>
@@ -173,181 +307,190 @@
                 <strong>25 de septiembre</strong>, como parte de los actos
                 cívicos de la institución.
             </p>
- <h3> Juramento de la Bandera</h3>
 
-             <div class="facebook-video">
+            <h3>Juramento de la Bandera</h3>
+
+            <div class="video">
 
                 <iframe
                     src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2049281865719595&show_text=false"
                     scrolling="no"
-                    frameborder="0"
                     allowfullscreen="true"
                     allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
                 </iframe>
 
             </div>
 
-        </div>
+        </article>
 
 
         <!-- ACTIVIDADES Y EVENTOS -->
-        <h2>Actividades y Eventos</h2>
 
-        <p>
+        <h2 class="titulo-seccion">
+            📅 Actividades y Eventos
+        </h2>
+
+        <p class="cronograma-intro">
             Cronograma de las principales actividades, fechas cívicas,
             culturales y eventos que se desarrollan durante el período
             lectivo de la institución.
         </p>
 
-        <table class="cronograma">
+        <div class="tabla-contenedor">
 
-            <thead>
-                <tr>
-                    <th>Fecha</th>
-                    <th>Actividad / Evento</th>
-                </tr>
-            </thead>
+            <table class="cronograma">
 
-            <tbody>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Actividad / Evento</th>
+                    </tr>
+                </thead>
 
-                <tr>
-                    <td class="fecha">4 de mayo</td>
-                    <td class="actividad">
-                        🎒 Inicio del año lectivo 2026-2027
-                    </td>
-                </tr>
+                <tbody>
 
-                <tr>
-                    <td class="fecha">24 de mayo</td>
-                    <td>
-                        🇪🇨 Conmemoración de la Batalla de Pichincha.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">4 de mayo</td>
+                        <td class="actividad">
+                            🎒 Inicio del año lectivo 2026-2027
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">1 de junio</td>
-                    <td>
-                        👧 Día del Niño – actividades institucionales.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">24 de mayo</td>
+                        <td>
+                            🇪🇨 Conmemoración de la Batalla de Pichincha.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">21 de junio</td>
-                    <td>
-                        ☀️ Actividades culturales relacionadas con el
-                        Inti Raymi.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">1 de junio</td>
+                        <td>
+                            👧 Día del Niño – actividades institucionales.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">24 de julio</td>
-                    <td>
-                        🇪🇨 Actividades por las Fiestas Julianas.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">21 de junio</td>
+                        <td>
+                            ☀️ Actividades culturales relacionadas con el
+                            Inti Raymi.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">25 de julio</td>
-                    <td class="actividad">
-                        🎉 Conmemoración de la Fundación de Santiago de Guayaquil.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">24 de julio</td>
+                        <td>
+                            🇪🇨 Actividades por las Fiestas Julianas.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">10 de agosto</td>
-                    <td>
-                        🇪🇨 Conmemoración del Primer Grito de Independencia.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">25 de julio</td>
+                        <td class="actividad">
+                            🎉 Conmemoración de la Fundación de Santiago de Guayaquil.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">5 de septiembre</td>
-                    <td class="actividad">
-                        🏆 Olimpiadas Matutinas.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">10 de agosto</td>
+                        <td>
+                            🇪🇨 Conmemoración del Primer Grito de Independencia.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">21 de septiembre</td>
-                    <td>
-                        🌱 Actividad cultural por el Kulla Raymi.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">5 de septiembre</td>
+                        <td class="actividad">
+                            🏆 Olimpiadas Matutinas.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">25 de septiembre</td>
-                    <td class="actividad">
-                        🇪🇨 Juramento de la Bandera.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">21 de septiembre</td>
+                        <td>
+                            🌱 Actividad cultural por el Kulla Raymi.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">26 de septiembre</td>
-                    <td>
-                        🇪🇨 Día de la Bandera Nacional.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">25 de septiembre</td>
+                        <td class="actividad">
+                            🇪🇨 Juramento de la Bandera.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">9 de octubre</td>
-                    <td class="actividad">
-                        🇪🇨 Independencia de Guayaquil.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">26 de septiembre</td>
+                        <td>
+                            🇪🇨 Día de la Bandera Nacional.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">2 de noviembre</td>
-                    <td>
-                        🕯️ Día de los Difuntos.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">9 de octubre</td>
+                        <td class="actividad">
+                            🇪🇨 Independencia de Guayaquil.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">3 de noviembre</td>
-                    <td>
-                        🇪🇨 Independencia de Cuenca.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">2 de noviembre</td>
+                        <td>
+                            🕯️ Día de los Difuntos.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">25 de noviembre</td>
-                    <td>
-                        🕊️ Actividades educativas por el Día Internacional
-                        de la Eliminación de la Violencia contra la Mujer.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">3 de noviembre</td>
+                        <td>
+                            🇪🇨 Independencia de Cuenca.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">1 al 24 de diciembre</td>
-                    <td>
-                        🎄 Actividades navideñas institucionales.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">25 de noviembre</td>
+                        <td>
+                            🕊️ Actividades educativas por el Día Internacional
+                            de la Eliminación de la Violencia contra la Mujer.
+                        </td>
+                    </tr>
 
-                <tr>
-                    <td class="fecha">24 de diciembre</td>
-                    <td>
-                        🎄 Actividades de cierre previo a Navidad.
-                    </td>
-                </tr>
+                    <tr>
+                        <td class="fecha">1 al 24 de diciembre</td>
+                        <td>
+                            🎄 Actividades navideñas institucionales.
+                        </td>
+                    </tr>
 
-            </tbody>
-        </table>
+                    <tr>
+                        <td class="fecha">24 de diciembre</td>
+                        <td>
+                            🎄 Actividades de cierre previo a Navidad.
+                        </td>
+                    </tr>
 
-    </div>
-</div>
-    <div class="volver">
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- BOTÓN PARA REGRESAR -->
+
+        <div class="volver">
 
             <a href="index.html" target="_self">
-                VOLVER A LA PÁGINA PRINCIPAL
+                ← VOLVER A LA PÁGINA PRINCIPAL
             </a>
 
         </div>
 
-
+    </main>
 
     <footer>
-        Unidad Educativa Fiscal Provincia Bolívar
+        <p>Unidad Educativa Fiscal Provincia Bolívar</p>
+        <p>Portal de Noticias y Novedades</p>
     </footer>
 
 </body>
